@@ -1,6 +1,6 @@
 ## WIKI - Get started with Unrealhx4Haxedeveop
 
-This is meant as a help to get started working with the awesome Unreal.hx plugin for Unreal Engine 4.
+This is meant as a help to get started working with Unreal.hx plugin for Unreal Engine 4.
 
 Please note that Unreal.hx is written by [Proletariatgames](http://proletariat.com/). You will find more information about it here : <https://github.com/proletariatgames/unreal.hx>. Also, please read the [**Unreal.hx Wiki!!**](https://github.com/proletariatgames/unreal.hx/wiki)
 
@@ -12,10 +12,10 @@ Please note that Unreal.hx is written by [Proletariatgames](http://proletariat.c
 
 * [Flashdevelop 5.xx](http://www.flashdevelop.org/) or [Haxedevelop 5.xx](http://haxedevelop.org/)
 * Unreal Engine 4.16 / 4.17 - *(Only 4.17 template exits for now)*
-* Visual Studio 2015 - (Uses the C++ compiler) *(2017 might work, but this is not tested)*
+* Visual Studio 2015 - (Uses the C++ compiler)
 * Haxe 3.4.3 / 3.4.4 - [Download here](https://haxe.org/download/)
-* Hxcpp 3.4.188 / 3.4.64 - *( haxelib install hxcpp )* *( Other versions might work, but this is not tested )*
-* Hxcs 3.4.0 - *( haxelib install hxcs )* *( Other versions might work, but this is not tested )*
+* Hxcpp 3.4.188 / 3.4.64 - *( haxelib install hxcpp )* 
+* Hxcs 3.4.0 - *( haxelib install hxcs )*
 
 
 
