@@ -8,7 +8,7 @@ Please note that Unreal.hx is written by [Proletariatgames](http://proletariat.c
 
 ***
 
-**Check that you have the following installed and working correctly:**
+**Check that you have the following installed and working correctly (Windows only):**
 
 * [Flashdevelop 5.xx](http://www.flashdevelop.org/) or [Haxedevelop 5.xx](http://haxedevelop.org/)
 * Unreal Engine 4.16 / 4.17 - *(Only 4.17 template exits for now)*
