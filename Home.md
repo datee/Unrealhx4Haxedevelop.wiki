@@ -24,14 +24,15 @@ Please note that Unreal.hx is written by [Proletariatgames](http://proletariat.c
 ***
 #### **Basic tutorial - Get started with Unreal.hx and Unreal4Haxedevelop:**
 
-1. Understanding Unreal Engine
-2. Anatomy of a project
-3. How does Haxe fit in and how does Unreal.hx it work?
-4. Working with Unrealhx4Haxedevelop
-5. Create a level
-6. Add some actors
-7. Unreal-specific metadata and working with blueprints
-8. Create some interaction
-9. Using UMG widgets with haxe
-10. Some words about externs
-11. Troubleshooting
+01. [Understanding Unreal Engine](https://github.com/datee/Unrealhx4Haxedevelop/wiki/01.-Understanding-Unreal-Engine)
+02. [Anatomy of a project](https://github.com/datee/Unrealhx4Haxedevelop/wiki/02.-Anatomy-of-a-project)
+03. [How does Haxe fit in and how does Unreal.hx it work?](https://github.com/datee/Unrealhx4Haxedevelop/wiki/03.-How-does-Haxe-fit-in-and-how-does-Unreal.hx-work%3F)
+04. [Working with Unrealhx4Haxedevelop](https://github.com/datee/Unrealhx4Haxedevelop/wiki/04.-Working-with-Unrealhx4Haxedevelop)
+05. [Create a level](https://github.com/datee/Unrealhx4Haxedevelop/wiki/05.-Create-a-level)
+06. [Add some actors](https://github.com/datee/Unrealhx4Haxedevelop/wiki/06.-Adding-actors)
+07. [Unreal-specific metadata](https://github.com/datee/Unrealhx4Haxedevelop/wiki/07.-Unreal-specific-metadata)
+08. [Working with blueprints](https://github.com/datee/Unrealhx4Haxedevelop/wiki/08.-Working-with-blueprints)
+09. [Create some interaction](https://github.com/datee/Unrealhx4Haxedevelop/wiki/09.-Create-some-interaction)
+10. [Using UMG widgets with haxe](https://github.com/datee/Unrealhx4Haxedevelop/wiki/10.-Using-UMG-widgets-with-haxe)
+11. [Some words about externs](https://github.com/datee/Unrealhx4Haxedevelop/wiki/11.-Some-words-about-externs)
+12. [Troubleshooting](https://github.com/datee/Unrealhx4Haxedevelop/wiki/12.-Troubleshooting)
